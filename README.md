@@ -36,4 +36,4 @@ More: [Anima](https://github.com/pacyuzu16/victoriavr) (an AI being that builds 
 
 - **Software Engineer**, [Skyline Consultancy & Engineering](https://skylineconsultancyengineering.com) (Apr 2026 – present)
 - **Software Engineer**, [AtSince24](https://atsince24.com) (Jan 2024 – present)
-- **Software Engineer (Internship)**, [Titanium Smart Life](https://titaniumsmartlife.com) (Jul 2026 – present)
+- **Software Engineer (Internship)**, [Titanium Smart Life](https://titaniumsmartlife.com) (Jul – Nov 2026)
